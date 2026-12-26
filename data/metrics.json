@@ -6,7 +6,7 @@
         "games": 3129,
         "model_mae": 5.78,
         "baseline_mae": 5.98,
-        "range_hit_rate": 0.683,
+        "range_hit_rate": 0.687,
         "rank_corr": 0.474
       },
       {
@@ -14,15 +14,15 @@
         "games": 581,
         "model_mae": 6.6,
         "baseline_mae": 6.9,
-        "range_hit_rate": 0.647,
-        "rank_corr": 0.401
+        "range_hit_rate": 0.649,
+        "rank_corr": 0.403
       },
       {
         "position": "RB",
         "games": 798,
-        "model_mae": 5.88,
+        "model_mae": 5.87,
         "baseline_mae": 6.05,
-        "range_hit_rate": 0.673,
+        "range_hit_rate": 0.675,
         "rank_corr": 0.472
       },
       {
@@ -30,160 +30,160 @@
         "games": 1235,
         "model_mae": 5.6,
         "baseline_mae": 5.76,
-        "range_hit_rate": 0.712,
-        "rank_corr": 0.449
+        "range_hit_rate": 0.718,
+        "rank_corr": 0.45
       },
       {
         "position": "TE",
         "games": 515,
-        "model_mae": 5.12,
+        "model_mae": 5.14,
         "baseline_mae": 5.34,
-        "range_hit_rate": 0.668,
-        "rank_corr": 0.279
+        "range_hit_rate": 0.672,
+        "rank_corr": 0.278
       }
     ],
     "2026 season so far": [
       {
         "position": "ALL",
-        "games": 2618,
+        "games": 2653,
         "model_mae": 5.76,
-        "baseline_mae": 5.96,
-        "range_hit_rate": 0.687,
-        "rank_corr": 0.494
+        "baseline_mae": 5.95,
+        "range_hit_rate": 0.691,
+        "rank_corr": 0.493
       },
       {
         "position": "QB",
-        "games": 485,
-        "model_mae": 6.44,
+        "games": 491,
+        "model_mae": 6.43,
         "baseline_mae": 6.73,
-        "range_hit_rate": 0.705,
-        "rank_corr": 0.442
+        "range_hit_rate": 0.709,
+        "rank_corr": 0.44
       },
       {
         "position": "RB",
-        "games": 678,
-        "model_mae": 5.8,
-        "baseline_mae": 5.95,
-        "range_hit_rate": 0.687,
-        "rank_corr": 0.501
+        "games": 688,
+        "model_mae": 5.81,
+        "baseline_mae": 5.93,
+        "range_hit_rate": 0.701,
+        "rank_corr": 0.497
       },
       {
         "position": "WR",
-        "games": 996,
-        "model_mae": 5.75,
-        "baseline_mae": 5.93,
-        "range_hit_rate": 0.683,
+        "games": 1011,
+        "model_mae": 5.76,
+        "baseline_mae": 5.92,
+        "range_hit_rate": 0.682,
         "rank_corr": 0.446
       },
       {
         "position": "TE",
-        "games": 459,
-        "model_mae": 5.0,
-        "baseline_mae": 5.23,
-        "range_hit_rate": 0.675,
-        "rank_corr": 0.327
+        "games": 463,
+        "model_mae": 4.97,
+        "baseline_mae": 5.22,
+        "range_hit_rate": 0.674,
+        "rank_corr": 0.332
       }
     ]
   },
   "importance": [
     {
       "feature": "ewm_ppr",
-      "importance": 1.306
+      "importance": 1.263
     },
     {
       "feature": "season_avg_ppr",
-      "importance": 0.221
+      "importance": 0.219
     },
     {
       "feature": "implied_total",
-      "importance": 0.103
-    },
-    {
-      "feature": "ewm_passing_yards",
-      "importance": 0.08
-    },
-    {
-      "feature": "ewm_carry_share",
-      "importance": 0.079
+      "importance": 0.091
     },
     {
       "feature": "l3_opportunities",
-      "importance": 0.066
+      "importance": 0.055
     },
     {
-      "feature": "l3_ppr",
-      "importance": 0.058
+      "feature": "ewm_passing_yards",
+      "importance": 0.052
     },
     {
       "feature": "ewm_opportunities",
-      "importance": 0.054
-    },
-    {
-      "feature": "def_factor",
-      "importance": 0.042
-    },
-    {
-      "feature": "ewm_attempts",
-      "importance": 0.041
+      "importance": 0.044
     },
     {
       "feature": "ewm_target_share",
-      "importance": 0.039
+      "importance": 0.04
+    },
+    {
+      "feature": "ewm_carry_share",
+      "importance": 0.036
+    },
+    {
+      "feature": "l3_ppr",
+      "importance": 0.035
+    },
+    {
+      "feature": "ewm_attempts",
+      "importance": 0.035
+    },
+    {
+      "feature": "def_factor",
+      "importance": 0.032
     },
     {
       "feature": "ewm_wopr",
       "importance": 0.03
     },
     {
-      "feature": "games_played",
-      "importance": 0.023
-    },
-    {
       "feature": "ewm_total_tds",
-      "importance": 0.017
-    },
-    {
-      "feature": "ewm_receiving_air_yards",
-      "importance": 0.013
-    },
-    {
-      "feature": "ewm_rushing_yards",
-      "importance": 0.012
+      "importance": 0.026
     },
     {
       "feature": "ewm_targets",
-      "importance": 0.011
+      "importance": 0.022
     },
     {
-      "feature": "pos_code",
-      "importance": 0.011
+      "feature": "ewm_receiving_air_yards",
+      "importance": 0.02
+    },
+    {
+      "feature": "ewm_air_yards_share",
+      "importance": 0.017
+    },
+    {
+      "feature": "games_played",
+      "importance": 0.014
+    },
+    {
+      "feature": "ewm_receptions",
+      "importance": 0.01
+    },
+    {
+      "feature": "ewm_rushing_yards",
+      "importance": 0.01
     },
     {
       "feature": "spread",
       "importance": 0.009
     },
     {
-      "feature": "ewm_air_yards_share",
-      "importance": 0.008
+      "feature": "home",
+      "importance": 0.006
     },
     {
-      "feature": "home",
-      "importance": 0.005
+      "feature": "pos_code",
+      "importance": 0.002
     },
     {
       "feature": "ewm_receiving_yards",
-      "importance": 0.002
-    },
-    {
-      "feature": "ewm_receptions",
-      "importance": 0.002
+      "importance": 0.001
     },
     {
       "feature": "ewm_carries",
-      "importance": -0.003
+      "importance": -0.001
     }
   ],
-  "train_rows": 33184,
+  "train_rows": 33247,
   "kdst": {
     "K": {
       "model_mae": 3.84,
@@ -196,7 +196,7 @@
       "games": 544
     }
   },
-  "updated_at": "Dec 25, 1:34 PM ET",
+  "updated_at": "Dec 26, 1:41 PM ET",
   "sleeper_benchmark": {
     "summary": [
       {
@@ -206,16 +206,16 @@
         "our_mae": 5.71,
         "sleeper_mae": 5.65,
         "blend_mae": 5.57,
-        "closer_pct": 0.477
+        "closer_pct": 0.485
       },
       {
         "season": 2025,
         "position": "QB",
         "games": 515,
-        "our_mae": 6.31,
+        "our_mae": 6.32,
         "sleeper_mae": 6.86,
-        "blend_mae": 6.3,
-        "closer_pct": 0.561
+        "blend_mae": 6.31,
+        "closer_pct": 0.563
       },
       {
         "season": 2025,
@@ -224,25 +224,25 @@
         "our_mae": 5.87,
         "sleeper_mae": 5.66,
         "blend_mae": 5.66,
-        "closer_pct": 0.453
+        "closer_pct": 0.458
       },
       {
         "season": 2025,
         "position": "WR",
         "games": 1230,
-        "our_mae": 5.61,
+        "our_mae": 5.6,
         "sleeper_mae": 5.46,
         "blend_mae": 5.47,
-        "closer_pct": 0.465
+        "closer_pct": 0.475
       },
       {
         "season": 2025,
         "position": "TE",
         "games": 515,
-        "our_mae": 5.12,
+        "our_mae": 5.14,
         "sleeper_mae": 4.91,
-        "blend_mae": 4.95,
-        "closer_pct": 0.456
+        "blend_mae": 4.96,
+        "closer_pct": 0.474
       },
       {
         "season": 2026,
@@ -295,14 +295,14 @@
         "season": 2025,
         "week": 1,
         "games": 182,
-        "our_mae": 5.66,
+        "our_mae": 5.67,
         "sleeper_mae": 5.36
       },
       {
         "season": 2025,
         "week": 2,
         "games": 188,
-        "our_mae": 5.65,
+        "our_mae": 5.67,
         "sleeper_mae": 5.21
       },
       {
@@ -316,14 +316,14 @@
         "season": 2025,
         "week": 4,
         "games": 189,
-        "our_mae": 5.48,
+        "our_mae": 5.46,
         "sleeper_mae": 5.24
       },
       {
         "season": 2025,
         "week": 5,
         "games": 159,
-        "our_mae": 5.54,
+        "our_mae": 5.55,
         "sleeper_mae": 5.28
       },
       {
@@ -344,42 +344,42 @@
         "season": 2025,
         "week": 8,
         "games": 155,
-        "our_mae": 5.7,
+        "our_mae": 5.71,
         "sleeper_mae": 5.38
       },
       {
         "season": 2025,
         "week": 9,
         "games": 161,
-        "our_mae": 5.61,
+        "our_mae": 5.59,
         "sleeper_mae": 5.43
       },
       {
         "season": 2025,
         "week": 10,
         "games": 156,
-        "our_mae": 5.98,
+        "our_mae": 6.0,
         "sleeper_mae": 5.85
       },
       {
         "season": 2025,
         "week": 11,
         "games": 167,
-        "our_mae": 5.79,
+        "our_mae": 5.8,
         "sleeper_mae": 6.02
       },
       {
         "season": 2025,
         "week": 12,
         "games": 156,
-        "our_mae": 5.85,
+        "our_mae": 5.84,
         "sleeper_mae": 5.88
       },
       {
         "season": 2025,
         "week": 13,
         "games": 187,
-        "our_mae": 5.18,
+        "our_mae": 5.19,
         "sleeper_mae": 5.23
       },
       {
@@ -393,7 +393,7 @@
         "season": 2025,
         "week": 15,
         "games": 176,
-        "our_mae": 6.05,
+        "our_mae": 6.02,
         "sleeper_mae": 6.04
       },
       {
@@ -414,7 +414,7 @@
         "season": 2025,
         "week": 18,
         "games": 145,
-        "our_mae": 5.61,
+        "our_mae": 5.65,
         "sleeper_mae": 5.8
       },
       {
